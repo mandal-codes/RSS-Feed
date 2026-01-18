@@ -6,6 +6,11 @@
 	objectVersion = 77;
 	objects = {
 
+/* Begin PBXBuildFile section */
+		7E37AE342F1C57BA0087DB9C /* FeedKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7E37AE332F1C57BA0087DB9C /* FeedKit */; };
+		7E37AE362F1C57BA0087DB9C /* XMLKit in Frameworks */ = {isa = PBXBuildFile; productRef = 7E37AE352F1C57BA0087DB9C /* XMLKit */; };
+/* End PBXBuildFile section */
+
 /* Begin PBXContainerItemProxy section */
 		7E37ADFD2F1BC0170087DB9C /* PBXContainerItemProxy */ = {
 			isa = PBXContainerItemProxy;
@@ -52,6 +57,8 @@
 			isa = PBXFrameworksBuildPhase;
 			buildActionMask = 2147483647;
 			files = (
+				7E37AE342F1C57BA0087DB9C /* FeedKit in Frameworks */,
+				7E37AE362F1C57BA0087DB9C /* XMLKit in Frameworks */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -112,6 +119,8 @@
 			);
 			name = "RSS Feed";
 			packageProductDependencies = (
+				7E37AE332F1C57BA0087DB9C /* FeedKit */,
+				7E37AE352F1C57BA0087DB9C /* XMLKit */,
 			);
 			productName = "RSS Feed";
 			productReference = 7E37ADEF2F1BC0160087DB9C /* RSS Feed.app */;
@@ -195,6 +204,9 @@
 			);
 			mainGroup = 7E37ADE62F1BC0160087DB9C;
 			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				7E37AE322F1C57BA0087DB9C /* XCRemoteSwiftPackageReference "FeedKit" */,
+			);
 			preferredProjectObjectVersion = 77;
 			productRefGroup = 7E37ADF02F1BC0160087DB9C /* Products */;
 			projectDirPath = "";
@@ -578,6 +590,30 @@
 			defaultConfigurationName = Release;
 		};
 /* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		7E37AE322F1C57BA0087DB9C /* XCRemoteSwiftPackageReference "FeedKit" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/nmdias/FeedKit";
+			requirement = {
+				kind = upToNextMajorVersion;
+				minimumVersion = 10.2.0;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7E37AE332F1C57BA0087DB9C /* FeedKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7E37AE322F1C57BA0087DB9C /* XCRemoteSwiftPackageReference "FeedKit" */;
+			productName = FeedKit;
+		};
+		7E37AE352F1C57BA0087DB9C /* XMLKit */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = 7E37AE322F1C57BA0087DB9C /* XCRemoteSwiftPackageReference "FeedKit" */;
+			productName = XMLKit;
+		};
+/* End XCSwiftPackageProductDependency section */
 	};
 	rootObject = 7E37ADE72F1BC0160087DB9C /* Project object */;
 }

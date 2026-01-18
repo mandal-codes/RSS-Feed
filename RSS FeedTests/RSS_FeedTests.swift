@@ -6,6 +6,8 @@
 //
 
 import Testing
+import Foundation
+
 @testable import RSS_Feed
 
 struct RSS_FeedTests {
@@ -14,4 +16,7 @@ struct RSS_FeedTests {
         // Write your test here and use APIs like `#expect(...)` to check expected conditions.
     }
 
+
 }
+
+
